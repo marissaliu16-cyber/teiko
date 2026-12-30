@@ -2,7 +2,7 @@
 
 Analysis of how the drug candidate **miraclib** affects immune cell populations, with an interactive dashboard.
 
-**Dashboard:** <!-- TODO: replace with your deployed Streamlit Community Cloud URL --> https://YOUR-APP.streamlit.app
+**Dashboard:** <!-- TODO: replace with your deployed Streamlit Community Cloud URL --> https://loblawbio.streamlit.app
 
 ## Quick start (GitHub Codespaces)
 
@@ -110,10 +110,3 @@ The data has 10,500 samples from 3,500 subjects in 3 projects.
 - **Samples per project:** prj1 has 384, prj3 has 272, and prj2 has none.
 - **Subjects by response:** 331 responders and 325 non-responders.
 - **Subjects by sex:** 344 male and 312 female.
-
-## Deploying the dashboard
-
-1. Push this repository to GitHub, including `cell-count.csv`.
-2. On [share.streamlit.io](https://share.streamlit.io), create an app that points at `dashboard.py`.
-3. On first launch the app builds `cell_counts.db` automatically.
-4. Paste the app URL at the top of this README.
